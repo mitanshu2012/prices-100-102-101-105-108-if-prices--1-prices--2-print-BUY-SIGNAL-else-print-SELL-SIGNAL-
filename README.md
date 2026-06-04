@@ -1,0 +1,1 @@
+# prices-100-102-101-105-108-if-prices--1-prices--2-print-BUY-SIGNAL-else-print-SELL-SIGNAL-
